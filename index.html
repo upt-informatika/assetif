@@ -1,0 +1,2322 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Presentasi QCC UPT Informatika - DMAIC Asset Management System v2</title>
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animation.css">
+</head>
+<body>
+
+  <!-- Top Progress Bar -->
+  <div class="progress-container">
+    <div class="progress-bar"></div>
+  </div>
+
+  <!-- Float Dots Navigation (Right) -->
+  <div class="dots-nav" id="dots-nav"></div>
+
+  <!-- Sidebar Trigger Button (Left Bottom) -->
+  <div class="sidebar-toggle" title="Buka Navigasi Slide">
+    <i class="fa-solid fa-bars"></i>
+  </div>
+
+  <!-- Sidebar Navigation Drawer -->
+  <div class="sidebar-drawer">
+    <div class="sidebar-header">
+      <h3>Daftar Slide</h3>
+    </div>
+    <ul class="sidebar-nav-list" id="sidebar-nav-list"></ul>
+  </div>
+
+  <!-- Main Presentation Container -->
+  <div class="presentation-container">
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 1: COVER -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Cover" data-phase="info">
+      <div class="cover-background"></div>
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <div class="cover-badge"><i class="fa-solid fa-sync"></i> Continuous Improvement</div>
+          <div class="cover-badge cover-badge-v2"><i class="fa-solid fa-code-branch"></i> QCC Versi 2.0</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="cover-wrapper">
+          <div class="cover-text-content animate-fade-in-up">
+            <h1 class="cover-title">
+              Pengembangan Sistem Manajemen Aset &amp; Stock Opname Terintegrasi
+            </h1>
+            <p class="cover-subtitle">
+              Penerapan Metodologi DMAIC (Define, Measure, Analyze, Improve, Control) untuk Peningkatan Efektivitas Pengelolaan Aset Internal UPT Informatika.
+            </p>
+            <div class="cover-meta">
+              <div class="cover-meta-item">
+                <strong>Penyaji:</strong>
+                QCC Team UPT Informatika
+              </div>
+              <div class="cover-meta-item">
+                <strong>Kategori:</strong>
+                Quality Control Circle
+              </div>
+              <div class="cover-meta-item">
+                <strong>Sponsor:</strong>
+                Yayasan Astra / Management
+              </div>
+            </div>
+          </div>
+          <div class="cover-illustration animate-zoom-in delay-2">
+            <!-- Modern SVG Asset Illustration -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="320" height="320">
+              <defs>
+                <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" style="stop-color:#00529C;stop-opacity:1" />
+                  <stop offset="100%" style="stop-color:#00A896;stop-opacity:1" />
+                </linearGradient>
+                <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+                  <feDropShadow dx="0" dy="12" stdDeviation="8" flood-color="#00529C" flood-opacity="0.15"/>
+                </filter>
+              </defs>
+              <g filter="url(#shadow)">
+                <rect x="80" y="80" width="240" height="240" rx="30" fill="url(#grad1)" />
+                <rect x="110" y="110" width="180" height="180" rx="20" fill="#FFFFFF" opacity="0.9" />
+                <!-- Asset Icons Graphic inside Mockup -->
+                <circle cx="200" cy="170" r="35" fill="#EBF3FC" />
+                <path d="M190 160h20v20h-20zM185 180h30v5h-30z" fill="#00529C" />
+                <circle cx="150" cy="240" r="22" fill="#E0F2F1" />
+                <i class="fa-solid fa-qrcode" style="font-size: 20px;"></i>
+                <path d="M142 235h16v10h-16z" fill="#00A896" />
+                <circle cx="250" cy="240" r="22" fill="#FFEFC2" />
+                <path d="M242 235l8 10 8-10" stroke="#FF7A00" stroke-width="3" fill="none" />
+                <!-- Connections -->
+                <path d="M200 205v15" stroke="#6E7B8B" stroke-dasharray="4" stroke-width="2" />
+                <path d="M165 225l25-10" stroke="#6E7B8B" stroke-dasharray="4" stroke-width="2" />
+                <path d="M235 225l-25-10" stroke="#6E7B8B" stroke-dasharray="4" stroke-width="2" />
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 1 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 2: AGENDA -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Agenda Presentasi" data-phase="info">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Agenda QCC</h2>
+          <div class="slide-subtitle-wrapper">Siklus DMAIC Continuous Improvement</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="chevron-timeline-wrapper animate-fade-in-up">
+          <div class="chevron-step define">
+            <div class="chevron-icon"><i class="fa-solid fa-bullseye"></i></div>
+            <div class="chevron-title">Define</div>
+            <div class="chevron-desc">Menentukan masalah utama, sasaran proyek, dan batasan ruang lingkup.</div>
+          </div>
+          <div class="chevron-step measure">
+            <div class="chevron-icon"><i class="fa-solid fa-chart-simple"></i></div>
+            <div class="chevron-title">Measure</div>
+            <div class="chevron-desc">Mengukur kondisi baseline data dan merumuskan standar performa.</div>
+          </div>
+          <div class="chevron-step analyze">
+            <div class="chevron-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+            <div class="chevron-title">Analyze</div>
+            <div class="chevron-desc">Mengidentifikasi akar penyebab masalah menggunakan Fishbone &amp; 5-Why.</div>
+          </div>
+          <div class="chevron-step improve">
+            <div class="chevron-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+            <div class="chevron-title">Improve</div>
+            <div class="chevron-desc">Merancang solusi sistemik, workflow baru, dan wireframe dashboard.</div>
+          </div>
+          <div class="chevron-step control">
+            <div class="chevron-icon"><i class="fa-solid fa-sliders"></i></div>
+            <div class="chevron-title">Control</div>
+            <div class="chevron-desc">Menjaga stabilitas performa sistem melalui SOP dan reminder otomatis.</div>
+          </div>
+          <div class="chevron-step result">
+            <div class="chevron-icon"><i class="fa-solid fa-award"></i></div>
+            <div class="chevron-title">Result</div>
+            <div class="chevron-desc">Evaluasi pencapaian benefit proyek, tangible &amp; intangible.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 2 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 3: LATAR BELAKANG -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Latar Belakang" data-phase="info">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Latar Belakang</h2>
+          <div class="slide-subtitle-wrapper">Perjalanan Pengembangan Sistem Asset</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="slide-grid-2">
+          <div class="text-block animate-fade-in-up">
+            <h3 class="section-tagline">Continuous Improvement</h3>
+            <p class="section-paragraph" style="text-align: left; margin-bottom: 15px;">
+              Pengelolaan aset di UPT Informatika terus bertransformasi. Pada <strong>Versi 1</strong>, kami berhasil bermigrasi dari spreadsheet manual ke sistem digital dasar.
+            </p>
+            <p class="section-paragraph" style="text-align: left;">
+              Namun, evaluasi operasional menunjukkan adanya <strong>kebutuhan baru</strong> yang krusial yang belum terakomodasi di Versi 1. Guna menutup celah (gap) tersebut, dikembangkanlah <strong>Sistem Asset Versi 2</strong> menggunakan kerangka DMAIC.
+            </p>
+          </div>
+          <div class="infographic-flow animate-zoom-in delay-2">
+            <div class="info-node">
+              <div class="info-node-icon"><i class="fa-solid fa-file-excel"></i></div>
+              <div class="info-node-title">Spreadsheet</div>
+              <div class="info-node-desc">Era manual, rentan error, tidak terintegrasi.</div>
+            </div>
+            <div class="info-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="info-node">
+              <div class="info-node-icon"><i class="fa-solid fa-code-branch"></i></div>
+              <div class="info-node-title">Versi 1</div>
+              <div class="info-node-desc">Aplikasi web dasar, pencatatan terpusat.</div>
+            </div>
+            <div class="info-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="info-node bg-blue">
+              <div class="info-node-icon"><i class="fa-solid fa-circle-check"></i></div>
+              <div class="info-node-title">Versi 2</div>
+              <div class="info-node-desc">Fitur lengkap, QR scan, automasi workflow.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 3 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 4: BUSINESS CASE -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Business Case" data-phase="info">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Business Case</h2>
+          <div class="slide-subtitle-wrapper">Mengapa Proyek Ini Penting</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="slide-grid-2">
+          <div class="glass-card animate-fade-in-up">
+            <h3 class="chart-title">Populasi Aset UPT Informatika</h3>
+            <div class="kpi-counter-container" style="grid-template-columns: 1fr 1fr; gap: 15px; margin-top: 15px;">
+              <div class="kpi-counter-card">
+                <div class="kpi-counter-icon" style="color: var(--astra-blue);"><i class="fa-solid fa-laptop"></i></div>
+                <div class="kpi-number count-up-number" data-target="866" data-suffix="">0</div>
+                <div class="kpi-label">Aset (Hardware/Fisik)</div>
+              </div>
+              <div class="kpi-counter-card">
+                <div class="kpi-counter-icon" style="color: var(--accent-teal);"><i class="fa-solid fa-box-archive"></i></div>
+                <div class="kpi-number count-up-number" data-target="1200" data-suffix="">0</div>
+                <div class="kpi-label">Non-Aset (Bahan Habis Pakai)</div>
+              </div>
+            </div>
+            <div class="total-badge-box" style="margin-top: 15px; text-align: center; padding: 10px; background-color: var(--astra-blue-light); border-radius: 8px; font-weight: 700; color: var(--astra-blue-dark);">
+              TOTAL KELOLAAN: <span class="count-up-number" data-target="2066">0</span> ITEMS
+            </div>
+          </div>
+          <div class="glass-card accent-teal animate-fade-in-up delay-2">
+            <h3 class="chart-title">Persyaratan Standar Operasional</h3>
+            <ul style="list-style: none; display: flex; flex-direction: column; gap: 15px; margin-top: 15px; font-size: 14px;">
+              <li><i class="fa-solid fa-clock-rotate-left" style="color: var(--accent-teal);"></i> <strong>Stock Opname Material:</strong> Wajib dilakukan setiap 3 bulan sekali.</li>
+              <li><i class="fa-solid fa-calendar-check" style="color: var(--accent-teal);"></i> <strong>Stock Opname Aset:</strong> Wajib dilakukan setiap 6 bulan sekali.</li>
+              <li><i class="fa-solid fa-route" style="color: var(--accent-teal);"></i> <strong>Mutasi &amp; Riwayat:</strong> Setiap pergeseran wajib tercatat dalam log audit.</li>
+              <li><i class="fa-solid fa-file-invoice" style="color: var(--accent-teal);"></i> <strong>Penghapusan (DUPAT):</strong> Memerlukan validasi dan berita acara digital.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 4 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 5: PROBLEM STATEMENT -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Problem Statement" data-phase="info">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Problem Statement</h2>
+          <div class="slide-subtitle-wrapper">Bottleneck Operasional pada Versi 1</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="slide-grid-3 animate-fade-in-up">
+          <div class="glass-card accent-red">
+            <h3 style="color: var(--accent-red); margin-bottom: 10px;"><i class="fa-solid fa-clipboard-question"></i> Stock Opname Manual</h3>
+            <p style="font-size: 13px; color: var(--text-secondary); line-height: 1.5;">Stock opname masih dilakukan dengan mencetak kertas dan checklist fisik, memakan waktu hingga 15 hari.</p>
+          </div>
+          <div class="glass-card accent-red">
+            <h3 style="color: var(--accent-red); margin-bottom: 10px;"><i class="fa-solid fa-file-circle-xmark"></i> Mutasi Tidak Tercatat</h3>
+            <p style="font-size: 13px; color: var(--text-secondary); line-height: 1.5;">Perpindahan aset antar laboratorium tidak ter-update di database sehingga data lokasi tidak akurat.</p>
+          </div>
+          <div class="glass-card accent-red">
+            <h3 style="color: var(--accent-red); margin-bottom: 10px;"><i class="fa-solid fa-circle-minus"></i> Fitur DUPAT Absen</h3>
+            <p style="font-size: 13px; color: var(--text-secondary); line-height: 1.5;">Proses usulan penghapusan aset rusak (DUPAT) belum memiliki sistem approval terstruktur.</p>
+          </div>
+          <div class="glass-card accent-red">
+            <h3 style="color: var(--accent-red); margin-bottom: 10px;"><i class="fa-solid fa-hourglass-empty"></i> Tanpa Riwayat Aset</h3>
+            <p style="font-size: 13px; color: var(--text-secondary); line-height: 1.5;">Tidak ada log kronologis perpindahan, perbaikan, atau penanggung jawab aset sebelumnya.</p>
+          </div>
+          <div class="glass-card accent-red">
+            <h3 style="color: var(--accent-red); margin-bottom: 10px;"><i class="fa-solid fa-chart-line-down"></i> Monitor Buta (No Dashboard)</h3>
+            <p style="font-size: 13px; color: var(--text-secondary); line-height: 1.5;">Manajemen tidak memiliki visualisasi total aset aktif, status peminjaman, atau peringatan stock opname.</p>
+          </div>
+          <div class="glass-card accent-red">
+            <h3 style="color: var(--accent-red); margin-bottom: 10px;"><i class="fa-solid fa-bug"></i> Bugs Sistem</h3>
+            <p style="font-size: 13px; color: var(--text-secondary); line-height: 1.5;">Error ketika mengekspor laporan tertentu dan masalah inkonsistensi input pada modul peminjaman.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 5 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 6: GOAL STATEMENT -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Goal Statement" data-phase="info">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Goal Statement</h2>
+          <div class="slide-subtitle-wrapper">Target Solusi Versi 2</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="slide-grid-2">
+          <div class="glass-card accent-teal animate-fade-in-up">
+            <h3 style="font-size: 20px; color: var(--accent-teal); margin-bottom: 15px;">Target Utama Proyek</h3>
+            <p class="section-paragraph" style="text-align: left; margin-bottom: 15px;">
+              Mengembangkan <strong>Sistem Asset Internal Versi 2</strong> yang andal dan komprehensif guna mendigitalisasi 100% alur pengelolaan aset UPT Informatika.
+            </p>
+            <div class="kpi-number" style="font-size: 48px; color: var(--astra-blue); margin: 10px 0;">100%</div>
+            <p style="font-size: 12px; color: var(--text-secondary); font-weight: 600; text-transform: uppercase;">Keakuratan Data &amp; Lokasi Aset</p>
+          </div>
+          <div class="glass-card animate-fade-in-up delay-2">
+            <h3 style="font-size: 16px; color: var(--astra-blue); margin-bottom: 15px;">Pilar Pengembangan Fitur</h3>
+            <ul style="list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 13px;">
+              <li><i class="fa-solid fa-circle-check" style="color: var(--accent-teal);"></i> <strong>Stock Opname Digital:</strong> Berbasis scanning QR Code pada perangkat mobile.</li>
+              <li><i class="fa-solid fa-circle-check" style="color: var(--accent-teal);"></i> <strong>Alur Mutasi Elektronik:</strong> Persetujuan mutasi via system dan pencatatan log otomatis.</li>
+              <li><i class="fa-solid fa-circle-check" style="color: var(--accent-teal);"></i> <strong>Modul DUPAT Terintegrasi:</strong> Penerbitan berita acara penghapusan digital.</li>
+              <li><i class="fa-solid fa-circle-check" style="color: var(--accent-teal);"></i> <strong>Dashboard Monitoring:</strong> Visualisasi grafik, tren, dan alert system (SLA).</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 6 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 7: PROJECT SCOPE -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Project Scope" data-phase="info">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Project Scope</h2>
+          <div class="slide-subtitle-wrapper">Batasan Pengembangan Proyek</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="slide-grid-2">
+          <div class="glass-card animate-fade-in-up">
+            <h3 style="color: var(--astra-blue); margin-bottom: 15px;"><i class="fa-solid fa-circle-dot" style="color: var(--astra-blue);"></i> In-Scope (Dalam Batasan)</h3>
+            <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 13px; color: var(--text-secondary);">
+              <li><i class="fa-solid fa-check" style="color: var(--accent-teal);"></i> Pengembangan Web Dashboard Monitoring</li>
+              <li><i class="fa-solid fa-check" style="color: var(--accent-teal);"></i> Integrasi Fitur Scan QR via Web/Mobile Browser</li>
+              <li><i class="fa-solid fa-check" style="color: var(--accent-teal);"></i> Modul Log Riwayat (History) &amp; Log Mutasi</li>
+              <li><i class="fa-solid fa-check" style="color: var(--accent-teal);"></i> Modul Pengajuan Penghapusan Aset (DUPAT)</li>
+              <li><i class="fa-solid fa-check" style="color: var(--accent-teal);"></i> Peringatan Otomatis (Email/System Alert)</li>
+            </ul>
+          </div>
+          <div class="glass-card accent-orange animate-fade-in-up delay-2">
+            <h3 style="color: var(--accent-orange); margin-bottom: 15px;"><i class="fa-solid fa-ban" style="color: var(--accent-orange);"></i> Out-Scope (Di Luar Batasan)</h3>
+            <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 13px; color: var(--text-secondary);">
+              <li><i class="fa-solid fa-xmark" style="color: var(--accent-red);"></i> Integrasi dengan Core System ERP Astra Group</li>
+              <li><i class="fa-solid fa-xmark" style="color: var(--accent-red);"></i> Pemasangan tag fisik RFID pada setiap barang</li>
+              <li><i class="fa-solid fa-xmark" style="color: var(--accent-red);"></i> Modul Akuntansi Penyusutan Aset secara Finansial</li>
+              <li><i class="fa-solid fa-xmark" style="color: var(--accent-red);"></i> Pengadaan Hardware Scanner Khusus</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 7 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 8: DMAIC OVERVIEW -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="DMAIC Overview" data-phase="info">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>DMAIC Overview</h2>
+          <div class="slide-subtitle-wrapper">Metodologi Pemecahan Masalah</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="flowchart-container animate-fade-in-up">
+          <div class="flow-node">
+            <i class="fa-solid fa-bullseye" style="font-size: 20px; color: var(--astra-blue); margin-bottom: 8px;"></i>
+            <div>DEFINE</div>
+          </div>
+          <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="flow-node">
+            <i class="fa-solid fa-chart-simple" style="font-size: 20px; color: var(--accent-teal); margin-bottom: 8px;"></i>
+            <div>MEASURE</div>
+          </div>
+          <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="flow-node">
+            <i class="fa-solid fa-magnifying-glass-chart" style="font-size: 20px; color: var(--accent-orange); margin-bottom: 8px;"></i>
+            <div>ANALYZE</div>
+          </div>
+          <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="flow-node">
+            <i class="fa-solid fa-wand-magic-sparkles" style="font-size: 20px; color: var(--accent-green); margin-bottom: 8px;"></i>
+            <div>IMPROVE</div>
+          </div>
+          <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="flow-node">
+            <i class="fa-solid fa-sliders" style="font-size: 20px; color: var(--accent-red); margin-bottom: 8px;"></i>
+            <div>CONTROL</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 8 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 9: DEFINE COVER -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Define Phase Divider" data-phase="define">
+      <div class="cover-background" style="background: radial-gradient(circle at 30% 70%, #EBF3FC 0%, #FFFFFF 100%);"></div>
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Fase 01</h2>
+          <div class="slide-subtitle-wrapper">Fase Pengenalan Proyek</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content text-center">
+        <h1 class="animate-zoom-in" style="font-size: 80px; font-weight: 900; color: var(--astra-blue-dark); letter-spacing: -2px;">DEFINE</h1>
+        <p class="animate-fade-in-up delay-2 section-paragraph" style="margin-top: 20px;">
+          "Menentukan Masalah Utama, Suara Pelanggan, Hubungan CTQ, dan Ruang Lingkup Proyek Secara Formal."
+        </p>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 9 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 10: VOC -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Voice of Customer" data-phase="define">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Voice of Customer (VOC)</h2>
+          <div class="slide-subtitle-wrapper">Kebutuhan Stakeholder UPT Informatika</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="modern-table-wrapper animate-fade-in-up">
+          <table class="modern-table">
+            <thead>
+              <tr>
+                <th>Stakeholder</th>
+                <th>Keluhan (Pain Point)</th>
+                <th>Harapan (Customer Needs)</th>
+                <th>Prioritas</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Koordinator UPT</strong></td>
+                <td>"Laporan posisi aset berantakan dan audit internal sangat lambat."</td>
+                <td>Dashboard real-time dengan status ringkas aset.</td>
+                <td><span class="badge-tag accent-red">Tinggi</span></td>
+              </tr>
+              <tr>
+                <td><strong>PIC Asset</strong></td>
+                <td>"Perlu waktu berminggu-minggu untuk stock opname lab."</td>
+                <td>Sistem scan barcode/QR mobile yang cepat.</td>
+                <td><span class="badge-tag accent-red">Tinggi</span></td>
+              </tr>
+              <tr>
+                <td><strong>PIC Non-Asset</strong></td>
+                <td>"Bahan habis pakai sering hilang tanpa jejak mutasi."</td>
+                <td>Pencatatan log transaksi mutasi barang masuk/keluar.</td>
+                <td><span class="badge-tag accent-orange">Sedang</span></td>
+              </tr>
+              <tr>
+                <td><strong>Laboran</strong></td>
+                <td>"Susah mengajukan penghapusan alat praktikum yang rusak."</td>
+                <td>Modul digital pengajuan DUPAT dan berita acara.</td>
+                <td><span class="badge-tag accent-teal">Rendah</span></td>
+              </tr>
+              <tr>
+                <td><strong>Mahasiswa</strong></td>
+                <td>"Proses pinjam alat lab memakan waktu lama di administrasi."</td>
+                <td>Approval pinjaman instan via digital.</td>
+                <td><span class="badge-tag accent-teal">Rendah</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 10 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 11: CTQ -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="CTQ Matrix" data-phase="define">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Critical to Quality (CTQ)</h2>
+          <div class="slide-subtitle-wrapper">Penerjemahan Kebutuhan ke Spesifikasi Teknis</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="modern-table-wrapper animate-fade-in-up">
+          <table class="modern-table">
+            <thead>
+              <tr>
+                <th>Voice of Customer (VOC)</th>
+                <th>Critical to Quality (CTQ)</th>
+                <th>Target Performa Terukur (Metric)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>"Stock opname memakan waktu terlalu lama."</td>
+                <td>Kecepatan verifikasi keberadaan fisik aset.</td>
+                <td><strong>Durasi Stock Opname &le; 3 Hari Kerja.</strong></td>
+              </tr>
+              <tr>
+                <td>"Inkonsistensi data lokasi barang di lab."</td>
+                <td>Akurasi pencatatan koordinat &amp; PIC ruang.</td>
+                <td><strong>Akurasi Lokasi Aset = 100%.</strong></td>
+              </tr>
+              <tr>
+                <td>"Proses approval DUPAT tidak transparan."</td>
+                <td>Penyelesaian siklus usulan penghapusan.</td>
+                <td><strong>SLA Approval DUPAT &le; 2 Hari Kerja.</strong></td>
+              </tr>
+              <tr>
+                <td>"Sulit melihat statistik ketersediaan barang."</td>
+                <td>Aksesibilitas data performa &amp; stok opname.</td>
+                <td><strong>Dashboard Uptime = 99.9%.</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 11 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 12: PROJECT CHARTER -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Project Charter" data-phase="define">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Project Charter</h2>
+          <div class="slide-subtitle-wrapper">Dokumen Resmi Mandat Proyek</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="charter-grid animate-fade-in-up">
+          <div class="charter-card">
+            <div class="charter-card-title"><i class="fa-solid fa-briefcase"></i> Business Case</div>
+            <div class="charter-card-content">UPT Informatika mengelola 2.066 item (Aset &amp; Non-Aset) senilai ratusan juta rupiah yang butuh audit berkala terstandarisasi.</div>
+          </div>
+          <div class="charter-card">
+            <div class="charter-card-title"><i class="fa-solid fa-triangle-exclamation"></i> Problem Statement</div>
+            <div class="charter-card-content">Waktu stock opname manual memakan 15 hari. Risiko kehilangan barang tinggi karena mutasi tidak tercatat secara digital.</div>
+          </div>
+          <div class="charter-card">
+            <div class="charter-card-title"><i class="fa-solid fa-bullseye"></i> Goal Statement</div>
+            <div class="charter-card-content">Mengurangi waktu stock opname hingga &le; 3 hari, merekam 100% riwayat mutasi, dan meminimalisir kesalahan data.</div>
+          </div>
+          <div class="charter-card">
+            <div class="charter-card-title"><i class="fa-solid fa-arrows-spin"></i> Scope</div>
+            <div class="charter-card-content">Pengembangan web dashboard, QR flow, modul mutasi, DUPAT, reminder log, dan pembenahan bug system.</div>
+          </div>
+          <div class="charter-card">
+            <div class="charter-card-title"><i class="fa-solid fa-calendar"></i> Timeline</div>
+            <div class="charter-card-content">Q3 2026 - Q4 2026 (Analisis, Desain, Uji Coba, Go-Live, Stabilisasi).</div>
+          </div>
+          <div class="charter-card">
+            <div class="charter-card-title"><i class="fa-solid fa-users"></i> Team</div>
+            <div class="charter-card-content">Sponsor: Yayasan | Leader: PIC Aset | Dev: Programmer UPT | Members: Laboran.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 12 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 13: SIPOC DIAGRAM -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="SIPOC Diagram" data-phase="define">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>SIPOC Diagram</h2>
+          <div class="slide-subtitle-wrapper">Peta Aliran Nilai Makro</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="sipoc-wrapper animate-fade-in-up">
+          <div class="sipoc-box">
+            <div class="sipoc-letter">S</div>
+            <div class="sipoc-title">Supplier</div>
+            <ul class="sipoc-list">
+              <li>Vendor Hardware</li>
+              <li>Logistik Kampus</li>
+              <li>Pihak Ketiga</li>
+            </ul>
+          </div>
+          <div class="sipoc-box">
+            <div class="sipoc-letter">I</div>
+            <div class="sipoc-title">Input</div>
+            <ul class="sipoc-list">
+              <li>Faktur &amp; Invoice</li>
+              <li>Data Spesifikasi</li>
+              <li>Usulan Lokasi</li>
+            </ul>
+          </div>
+          <div class="sipoc-box">
+            <div class="sipoc-letter">P</div>
+            <div class="sipoc-title">Process</div>
+            <ul class="sipoc-list">
+              <li>1. Registrasi Item</li>
+              <li>2. Cetak QR Code</li>
+              <li>3. Audit / Opname</li>
+              <li>4. Usulan Mutasi</li>
+            </ul>
+          </div>
+          <div class="sipoc-box">
+            <div class="sipoc-letter">O</div>
+            <div class="sipoc-title">Output</div>
+            <ul class="sipoc-list">
+              <li>Data Terverifikasi</li>
+              <li>Log Mutasi Akurat</li>
+              <li>B.A Penghapusan</li>
+            </ul>
+          </div>
+          <div class="sipoc-box">
+            <div class="sipoc-letter">C</div>
+            <div class="sipoc-title">Customer</div>
+            <ul class="sipoc-list">
+              <li>Pimpinan UPT</li>
+              <li>Laboran &amp; Mahasiswa</li>
+              <li>Auditor Kampus</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 13 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 14: MEASURE COVER -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Measure Phase Divider" data-phase="measure">
+      <div class="cover-background" style="background: radial-gradient(circle at 30% 70%, #E0F2F1 0%, #FFFFFF 100%);"></div>
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Fase 02</h2>
+          <div class="slide-subtitle-wrapper">Fase Pengukuran Baseline</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content text-center">
+        <h1 class="animate-zoom-in" style="font-size: 80px; font-weight: 900; color: var(--accent-teal); letter-spacing: -2px;">MEASURE</h1>
+        <p class="animate-fade-in-up delay-2 section-paragraph" style="margin-top: 20px;">
+          "Mengukur Kondisi Kinerja Aset Saat Ini, Menerapkan Standar Performa, dan Mengumpulkan Data Masalah."
+        </p>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 14 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 15: CURRENT PERFORMANCE -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Current Performance" data-phase="measure">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Current Performance</h2>
+          <div class="slide-subtitle-wrapper">Kondisi Pengelolaan Aset UPT</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="kpi-counter-container animate-fade-in-up">
+          <div class="kpi-counter-card">
+            <div class="kpi-counter-icon"><i class="fa-solid fa-laptop"></i></div>
+            <div class="kpi-number count-up-number" data-target="866" data-suffix="">0</div>
+            <div class="kpi-label">Aset Terdaftar</div>
+          </div>
+          <div class="kpi-counter-card">
+            <div class="kpi-counter-icon"><i class="fa-solid fa-box-archive"></i></div>
+            <div class="kpi-number count-up-number" data-target="1200" data-suffix="">0</div>
+            <div class="kpi-label">Non-Aset / Bahan</div>
+          </div>
+          <div class="kpi-counter-card">
+            <div class="kpi-counter-icon"><i class="fa-solid fa-boxes-stacked"></i></div>
+            <div class="kpi-number count-up-number" data-target="2066" data-suffix="">0</div>
+            <div class="kpi-label">Total Kelolaan</div>
+          </div>
+          <div class="kpi-counter-card">
+            <div class="kpi-counter-icon"><i class="fa-solid fa-receipt"></i></div>
+            <div class="kpi-number count-up-number" data-target="169" data-suffix=" Transaksi">0</div>
+            <div class="kpi-label">Transaksi Peminjaman 2024</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 15 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 16: PERFORMANCE STANDARD -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Performance Standard" data-phase="measure">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Performance Standard</h2>
+          <div class="slide-subtitle-wrapper">Standar Operasional yang Ditetapkan</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="slide-grid-4 animate-fade-in-up">
+          <div class="glass-card accent-teal">
+            <div style="font-size: 24px; margin-bottom: 10px; color: var(--accent-teal);"><i class="fa-solid fa-hourglass-half"></i></div>
+            <h4 style="margin-bottom: 5px;">Siklus Opname Material</h4>
+            <p style="font-size: 12px; color: var(--text-secondary);">Dilakukan rutin maksimal setiap <strong>3 Bulan</strong> sekali.</p>
+          </div>
+          <div class="glass-card accent-teal">
+            <div style="font-size: 24px; margin-bottom: 10px; color: var(--accent-teal);"><i class="fa-solid fa-calendar-days"></i></div>
+            <h4 style="margin-bottom: 5px;">Siklus Opname Aset</h4>
+            <p style="font-size: 12px; color: var(--text-secondary);">Dilakukan rutin maksimal setiap <strong>6 Bulan</strong> sekali.</p>
+          </div>
+          <div class="glass-card accent-teal">
+            <div style="font-size: 24px; margin-bottom: 10px; color: var(--accent-teal);"><i class="fa-solid fa-file-signature"></i></div>
+            <h4 style="margin-bottom: 5px;">Dokumentasi Mutasi</h4>
+            <p style="font-size: 12px; color: var(--text-secondary);">Setiap mutasi <strong>wajib terdokumentasi</strong> dan disetujui dalam system.</p>
+          </div>
+          <div class="glass-card accent-teal">
+            <div style="font-size: 24px; margin-bottom: 10px; color: var(--accent-teal);"><i class="fa-solid fa-clipboard-check"></i></div>
+            <h4 style="margin-bottom: 5px;">Approval DUPAT</h4>
+            <p style="font-size: 12px; color: var(--text-secondary);">Setiap berkas penghapusan wajib melalui <strong>validasi &amp; approval</strong> berjenjang.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 16 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 17: CURRENT KPI -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Current KPI" data-phase="measure">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Current KPI</h2>
+          <div class="slide-subtitle-wrapper">Tingkat Efisiensi Sistem Eksisting</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="slide-grid-2">
+          <div class="glass-card animate-fade-in-up">
+            <h3 class="chart-title">Efektivitas Proses Opname (Target &le; 3 Hari)</h3>
+            <div class="chart-area" style="height: 180px;">
+              <canvas id="gaugeChart"></canvas>
+            </div>
+            <div style="text-align: center; margin-top: 10px; font-weight: 700; color: var(--accent-red);">
+              Aktual: 15 Hari Kerja (Gap: 12 Hari)
+            </div>
+          </div>
+          <div class="glass-card animate-fade-in-up delay-2">
+            <h3 class="chart-title">Persentase Digitalisasi Proses Aset</h3>
+            <div class="chart-area" style="height: 180px; width: 180px; margin: 0 auto;">
+              <canvas id="progressCircleChart"></canvas>
+            </div>
+            <div style="text-align: center; margin-top: 10px; font-weight: 700; color: var(--astra-blue);">
+              Aktual: 25% Digital (Sisanya Manual/Kertas)
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 17 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 18: DATA COLLECTION PLAN -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Data Collection Plan" data-phase="measure">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Data Collection Plan</h2>
+          <div class="slide-subtitle-wrapper">Metode Pengumpulan Data Masalah</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="modern-table-wrapper animate-fade-in-up">
+          <table class="modern-table">
+            <thead>
+              <tr>
+                <th>Metrik Data</th>
+                <th>Jenis Data</th>
+                <th>Sumber Data</th>
+                <th>Jumlah Sampel</th>
+                <th>Alat Pengukuran</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Cycle Time Stock Opname</strong></td>
+                <td>Kontinu (Hari)</td>
+                <td>Log Aktivitas / Observasi Fisik</td>
+                <td>3 Periode Terakhir</td>
+                <td>Stopwatch / Log Server</td>
+              </tr>
+              <tr>
+                <td><strong>Laju Kesalahan Input Lokasi</strong></td>
+                <td>Diskrit (Jumlah Cacat)</td>
+                <td>Audit Fisik vs Database</td>
+                <td>150 Sampel Barang</td>
+                <td>Check Sheet Lokasi</td>
+              </tr>
+              <tr>
+                <td><strong>Frekuensi Keluhan User (Feedback)</strong></td>
+                <td>Diskrit (Jumlah Tiket)</td>
+                <td>Kuesioner / Helpdesk Log</td>
+                <td>50 Responden</td>
+                <td>Skala Likert</td>
+              </tr>
+              <tr>
+                <td><strong>Biaya Penanganan Manual</strong></td>
+                <td>Kontinu (Rupiah)</td>
+                <td>Kertas, Print, &amp; Lembur Laboran</td>
+                <td>Rekap 1 Tahun Anggaran</td>
+                <td>Faktur Biaya Operasional</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 18 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 19: PARETO CHART -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Pareto Chart" data-phase="measure">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Pareto Chart</h2>
+          <div class="slide-subtitle-wrapper">Analisis Masalah Utama (Kontributor Terbesar)</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="chart-container-wrapper animate-fade-in-up">
+          <div class="chart-card-full">
+            <h3 class="chart-title">Diagram Pareto Masalah Operasional Aset</h3>
+            <div class="chart-area">
+              <canvas id="paretoChart"></canvas>
+            </div>
+          </div>
+          <div class="glass-card accent-orange" style="display: flex; flex-direction: column; justify-content: center;">
+            <h4 style="color: var(--accent-orange); margin-bottom: 10px;"><i class="fa-solid fa-magnifying-glass-chart"></i> Analisis Aturan 80/20</h4>
+            <p style="font-size: 13px; color: var(--text-secondary); line-height: 1.6;">
+              Berdasarkan diagram Pareto di samping, <strong>Spreadsheet Error (42%)</strong> dan <strong>Delay Stock Opname (31%)</strong> menyumbang total <strong>73% dari keseluruhan masalah</strong> pengelolaan aset.
+            </p>
+            <p style="font-size: 13px; color: var(--text-secondary); line-height: 1.6; margin-top: 10px;">
+              Fokus pemecahan masalah (improvement) akan diprioritaskan untuk menyelesaikan kedua kategori ini.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 19 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 20: ANALYZE COVER -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Analyze Phase Divider" data-phase="analyze">
+      <div class="cover-background" style="background: radial-gradient(circle at 30% 70%, #FFEFC2 0%, #FFFFFF 100%);"></div>
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Fase 03</h2>
+          <div class="slide-subtitle-wrapper">Fase Analisis Akar Masalah</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content text-center">
+        <h1 class="animate-zoom-in" style="font-size: 80px; font-weight: 900; color: var(--accent-orange); letter-spacing: -2px;">ANALYZE</h1>
+        <p class="animate-fade-in-up delay-2 section-paragraph" style="margin-top: 20px;">
+          "Melakukan Analisis Gap, Memetakan Diagram Fishbone, Melakukan Penelusuran 5-Why, dan Menemukan Akar Masalah."
+        </p>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 20 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 21: GAP ANALYSIS -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Gap Analysis" data-phase="analyze">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Gap Analysis</h2>
+          <div class="slide-subtitle-wrapper">Perbandingan Kondisi Eksisting vs Target</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="modern-table-wrapper animate-fade-in-up">
+          <table class="modern-table">
+            <thead>
+              <tr>
+                <th>Proses Operasional</th>
+                <th>Kondisi Eksisting (Current)</th>
+                <th>Kondisi Sasaran (Target)</th>
+                <th>Analisis Selisih (Gap)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Durasi Stock Opname</strong></td>
+                <td>15 Hari Kerja (Manual Kertas)</td>
+                <td>&le; 3 Hari Kerja (Digital Scan)</td>
+                <td><span style="color: var(--accent-red); font-weight: 700;">Selisih 12 Hari Kerja</span></td>
+              </tr>
+              <tr>
+                <td><strong>Pencatatan Mutasi</strong></td>
+                <td>Ad-hoc, verbal, sering lupa diinput</td>
+                <td>100% Terekam &amp; Approval digital</td>
+                <td><span style="color: var(--accent-red); font-weight: 700;">Log riwayat kosong/rusak</span></td>
+              </tr>
+              <tr>
+                <td><strong>Modul DUPAT</strong></td>
+                <td>Belum ada di sistem web v1</td>
+                <td>Tersedia menu khusus berita acara</td>
+                <td><span style="color: var(--accent-red); font-weight: 700;">Usulan hilang di email/chat</span></td>
+              </tr>
+              <tr>
+                <td><strong>Dashboard Pimpinan</strong></td>
+                <td>Tidak ada visualisasi visual</td>
+                <td>Grafik &amp; monitoring terpusat</td>
+                <td><span style="color: var(--accent-red); font-weight: 700;">Buta kondisi total aset saat ini</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 21 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 22: FISHBONE DIAGRAM -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Fishbone Diagram" data-phase="analyze">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Fishbone Diagram</h2>
+          <div class="slide-subtitle-wrapper">Ishikawa Diagram untuk Masalah Opname Lambat</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="fishbone-wrapper animate-fade-in-up">
+          <!-- Spine & Head -->
+          <div class="fishbone-spine"></div>
+          <div class="fishbone-head">PROSES OPNAME LAMBAT (15 HARI)</div>
+
+          <!-- Bones Top -->
+          <div class="fishbone-bone top bone-1">
+            <div class="bone-title">Man (Manusia)</div>
+            <ul class="bone-cause-list">
+              <li>Laboran overload</li>
+              <li>Human error checklist</li>
+            </ul>
+          </div>
+          <div class="fishbone-bone top bone-2">
+            <div class="bone-title">Machine (Sistem)</div>
+            <ul class="bone-cause-list">
+              <li>Aplikasi V1 tanpa QR</li>
+              <li>Server lambat</li>
+            </ul>
+          </div>
+          <div class="fishbone-bone top bone-3">
+            <div class="bone-title">Method (Metode)</div>
+            <ul class="bone-cause-list">
+              <li>Manual Checklist</li>
+              <li>Tanpa SOP digital</li>
+            </ul>
+          </div>
+
+          <!-- Bones Bottom -->
+          <div class="fishbone-bone bottom bone-4">
+            <div class="bone-title">Material (Barang)</div>
+            <ul class="bone-cause-list">
+              <li>Label fisik rusak/hilang</li>
+              <li>Aset tidak berkode</li>
+            </ul>
+          </div>
+          <div class="fishbone-bone bottom bone-5">
+            <div class="bone-title">Measurement</div>
+            <ul class="bone-cause-list">
+              <li>No KPI dashboard</li>
+              <li>Data audit manual</li>
+            </ul>
+          </div>
+          <div class="fishbone-bone bottom bone-6">
+            <div class="bone-title">Environment</div>
+            <ul class="bone-cause-list">
+              <li>Lokasi aset berserakan</li>
+              <li>Ruang penyimpanan sempit</li>
+            </ul>
+          </div>
+
+          <!-- Fallback mobile list (hidden on desktop, active on mobile responsive) -->
+          <div class="bone-cause-list-mobile" style="display: none;">
+            <div class="bone-mobile-category"><strong>Man:</strong> Laboran overload &amp; Human error checklist</div>
+            <div class="bone-mobile-category"><strong>Machine:</strong> Aplikasi V1 belum memiliki scanner QR &amp; server kurang responsif</div>
+            <div class="bone-mobile-category"><strong>Method:</strong> Flow audit manual checklist kertas &amp; tidak ada SOP terstandar</div>
+            <div class="bone-mobile-category"><strong>Material:</strong> Label barang sobek/hilang &amp; banyak barang baru belum dilabeli</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 22 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 23: 5 WHY ANALYSIS -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="5 Why Analysis" data-phase="analyze">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>5 Why Analysis</h2>
+          <div class="slide-subtitle-wrapper">Penelusuran Akar Masalah Secara Mendalam</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="why-timeline animate-fade-in-up">
+          <div class="why-step">
+            <div class="why-number">1</div>
+            <div class="why-card">
+              <div class="why-question">Mengapa Stock Opname UPT membutuhkan waktu 15 hari?</div>
+              <div class="why-answer">Karena laboran harus mencocokkan ratusan data fisik di kertas checklist satu per satu ke database komputer.</div>
+            </div>
+          </div>
+          <div class="why-step">
+            <div class="why-number">2</div>
+            <div class="why-card">
+              <div class="why-question">Mengapa pencocokan data fisik dilakukan secara manual satu per satu?</div>
+              <div class="why-answer">Karena tidak ada media verifikasi otomatis langsung di lokasi penyimpanan barang/lab.</div>
+            </div>
+          </div>
+          <div class="why-step">
+            <div class="why-number">3</div>
+            <div class="why-card">
+              <div class="why-question">Mengapa tidak ada media verifikasi otomatis di lokasi?</div>
+              <div class="why-answer">Karena label aset fisik di UPT Informatika belum memuat QR code / kode unik yang dapat dipindai.</div>
+            </div>
+          </div>
+          <div class="why-step">
+            <div class="why-number">4</div>
+            <div class="why-card">
+              <div class="why-question">Mengapa sistem web internal V1 belum mendukung pencetakan dan pemindaian QR code?</div>
+              <div class="why-answer">Karena pada pengerjaan versi pertama, ruang lingkup proyek dibatasi hanya pada migrasi input spreadsheet ke basis data dasar.</div>
+            </div>
+          </div>
+          <div class="why-step root-cause">
+            <div class="why-number"><i class="fa-solid fa-circle-exclamation"></i></div>
+            <div class="why-card">
+              <div class="why-question">Mengapa tidak dikembangkan fitur integrasi verifikasi langsung setelah migrasi data selesai?</div>
+              <div class="why-answer"><strong>AKAR MASALAH (Root Cause):</strong> Tidak adanya evaluasi berkala dan modul otomatisasi operasional yang terintegrasi (seperti QR scanner, Workflow Mutasi, dan DUPAT) pada platform V1.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 23 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 24: ROOT CAUSE MATRIX -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Root Cause Matrix" data-phase="analyze">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Root Cause Matrix</h2>
+          <div class="slide-subtitle-wrapper">Validasi Akar Penyebab Masalah</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="modern-table-wrapper animate-fade-in-up">
+          <table class="modern-table">
+            <thead>
+              <tr>
+                <th>Akar Masalah (Root Cause Candidate)</th>
+                <th>Dampak Terhadap Proses</th>
+                <th>Bobot Masalah (1-10)</th>
+                <th>Tindakan / Rencana Solusi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Pencatatan mutasi aset masih verbal / ad-hoc</strong></td>
+                <td>Data lokasi di system salah total, memicu salah hitung saat audit.</td>
+                <td>8.5</td>
+                <td>Wajib membuat modul form pengajuan mutasi dengan tanda tangan digital &amp; approval.</td>
+              </tr>
+              <tr>
+                <td><strong>Proses stock opname manual tanpa scanner</strong></td>
+                <td>Durasi penyelesaian 15 hari, laboran lelah, rawan data ganda.</td>
+                <td>9.5</td>
+                <td>Implementasi QR Code Generator &amp; Mobile Web QR Code Scanner.</td>
+              </tr>
+              <tr>
+                <td><strong>Modul DUPAT (Penghapusan) belum tersedia</strong></td>
+                <td>Aset rusak menumpuk di database dan gudang tanpa status jelas.</td>
+                <td>7.0</td>
+                <td>Membuat sub-modul DUPAT dengan alur Berita Acara Serah Terima (BAST).</td>
+              </tr>
+              <tr>
+                <td><strong>Pimpinan UPT tidak memiliki monitor visual dashboard</strong></td>
+                <td>Pimpinan kesulitan mengambil keputusan audit/pengadaan aset baru.</td>
+                <td>8.0</td>
+                <td>Pembuatan dashboard infografis interaktif dan monitoring status stock.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 24 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 25: AS IS BUSINESS PROCESS -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="AS IS Process" data-phase="analyze">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>AS IS Business Process</h2>
+          <div class="slide-subtitle-wrapper">Alur Kerja Lama (Lambat &amp; Manual)</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="flowchart-container animate-fade-in-up">
+          <div class="flow-node accent-red">
+            <i class="fa-solid fa-file-invoice" style="margin-bottom: 5px;"></i>
+            <div>Cetak Checklist Kertas</div>
+          </div>
+          <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="flow-node accent-red">
+            <i class="fa-solid fa-magnifying-glass" style="margin-bottom: 5px;"></i>
+            <div>Verifikasi Fisik di Lab (Manual)</div>
+          </div>
+          <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="flow-node accent-red">
+            <i class="fa-solid fa-pen-to-square" style="margin-bottom: 5px;"></i>
+            <div>Tulis Hasil &amp; Coret Kertas</div>
+          </div>
+          <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="flow-node accent-red">
+            <i class="fa-solid fa-keyboard" style="margin-bottom: 5px;"></i>
+            <div>Re-input Data ke Web V1</div>
+          </div>
+          <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="flow-node accent-red">
+            <i class="fa-solid fa-circle-exclamation" style="margin-bottom: 5px;"></i>
+            <div>Verifikasi Manual Manual</div>
+          </div>
+        </div>
+        <div style="margin-top: 25px; padding: 12px; background-color: #FFEBEE; border-radius: 8px; border-left: 4px solid var(--accent-red); font-size: 13px; font-weight: 500; color: var(--accent-red);">
+          <i class="fa-solid fa-triangle-exclamation"></i> <strong>Kerugian Alur AS-IS:</strong> Membutuhkan double-entry data, risiko tinggi salah input data kertas ke website, dan tidak ada pelacakan waktu nyata.
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 25 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 26: IMPROVE COVER -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Improve Phase Divider" data-phase="improve">
+      <div class="cover-background" style="background: radial-gradient(circle at 30% 70%, #E8F5E9 0%, #FFFFFF 100%);"></div>
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Fase 04</h2>
+          <div class="slide-subtitle-wrapper">Fase Pengembangan Solusi</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content text-center">
+        <h1 class="animate-zoom-in" style="font-size: 80px; font-weight: 900; color: var(--accent-green); letter-spacing: -2px;">IMPROVE</h1>
+        <p class="animate-fade-in-up delay-2 section-paragraph" style="margin-top: 20px;">
+          "Merancang Alur Proses Baru, Membuat Wireframe Dashboard Monitoring, Melakukan Scan QR, dan Membangun Peta Jalan Implementasi."
+        </p>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 26 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 27: TO BE BUSINESS PROCESS -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="TO BE Process" data-phase="improve">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>TO BE Business Process</h2>
+          <div class="slide-subtitle-wrapper">Alur Kerja Baru (Digital &amp; Cepat)</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="flowchart-container animate-fade-in-up">
+          <div class="flow-node accent-green">
+            <i class="fa-solid fa-gears" style="margin-bottom: 5px;"></i>
+            <div>Generate Jadwal Opname</div>
+          </div>
+          <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="flow-node accent-green">
+            <i class="fa-solid fa-qrcode" style="margin-bottom: 5px;"></i>
+            <div>Scan QR Code Barang via Mobile</div>
+          </div>
+          <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="flow-node accent-green">
+            <i class="fa-solid fa-shield-halved" style="margin-bottom: 5px;"></i>
+            <div>Validasi Otomatis System</div>
+          </div>
+          <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="flow-node accent-green">
+            <i class="fa-solid fa-user-check" style="margin-bottom: 5px;"></i>
+            <div>Approval Online PIC Lab</div>
+          </div>
+          <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="flow-node accent-green">
+            <i class="fa-solid fa-square-poll-vertical" style="margin-bottom: 5px;"></i>
+            <div>Auto Update Dashboard</div>
+          </div>
+        </div>
+        <div style="margin-top: 25px; padding: 12px; background-color: var(--accent-teal-light); border-radius: 8px; border-left: 4px solid var(--accent-teal); font-size: 13px; font-weight: 500; color: var(--astra-blue-dark);">
+          <i class="fa-solid fa-circle-check"></i> <strong>Keuntungan Alur TO-BE:</strong> Data langsung terverifikasi di server seketika setelah scan dilakukan. Waktu pengerjaan berkurang drastis, eliminasi checklist kertas.
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 27 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 28: ASSET LIFECYCLE -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Asset Lifecycle" data-phase="improve">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Asset Lifecycle</h2>
+          <div class="slide-subtitle-wrapper">Siklus Hidup Aset Terintegrasi</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="lifecycle-grid animate-fade-in-up">
+          <div class="lifecycle-card">
+            <div class="lifecycle-card-number">1</div>
+            <div class="lifecycle-card-title">Pengadaan</div>
+          </div>
+          <div class="lifecycle-card">
+            <div class="lifecycle-card-number">2</div>
+            <div class="lifecycle-card-title">Registrasi</div>
+          </div>
+          <div class="lifecycle-card">
+            <div class="lifecycle-card-number">3</div>
+            <div class="lifecycle-card-title">Peminjaman</div>
+          </div>
+          <div class="lifecycle-card">
+            <div class="lifecycle-card-number">4</div>
+            <div class="lifecycle-card-title">Pengembalian</div>
+          </div>
+          <div class="lifecycle-card">
+            <div class="lifecycle-card-number">5</div>
+            <div class="lifecycle-card-title">Stock Opname</div>
+          </div>
+          <div class="lifecycle-card">
+            <div class="lifecycle-card-number">6</div>
+            <div class="lifecycle-card-title">Mutasi</div>
+          </div>
+          <div class="lifecycle-card">
+            <div class="lifecycle-card-number">7</div>
+            <div class="lifecycle-card-title">Perbaikan</div>
+          </div>
+          <div class="lifecycle-card">
+            <div class="lifecycle-card-number">8</div>
+            <div class="lifecycle-card-title">DUPAT</div>
+          </div>
+          <div class="lifecycle-card">
+            <div class="lifecycle-card-number">9</div>
+            <div class="lifecycle-card-title">Penghapusan</div>
+          </div>
+        </div>
+        <p class="section-paragraph" style="margin-top: 20px; font-size: 13px;">
+          Sistem Asset Versi 2 merangkum seluruh 9 tahapan siklus hidup aset ini dalam satu basis data tunggal yang saling terhubung.
+        </p>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 28 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 29: NEW FEATURES -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Fitur Baru Versi 2" data-phase="improve">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Fitur Baru Versi 2</h2>
+          <div class="slide-subtitle-wrapper">Continuous Improvement System</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="slide-grid-4 animate-fade-in-up">
+          <div class="glass-card">
+            <i class="fa-solid fa-qrcode" style="font-size: 24px; color: var(--astra-blue); margin-bottom: 10px;"></i>
+            <h4 style="margin-bottom: 5px;">Stock Opname QR</h4>
+            <p style="font-size: 11px; color: var(--text-secondary);">Pemindaian aset fisik menggunakan kamera browser HP.</p>
+          </div>
+          <div class="glass-card">
+            <i class="fa-solid fa-route" style="font-size: 24px; color: var(--astra-blue); margin-bottom: 10px;"></i>
+            <h4 style="margin-bottom: 5px;">Workflow Mutasi</h4>
+            <p style="font-size: 11px; color: var(--text-secondary);">Persetujuan mutasi online antara PIC pengirim &amp; penerima.</p>
+          </div>
+          <div class="glass-card">
+            <i class="fa-solid fa-file-signature" style="font-size: 24px; color: var(--astra-blue); margin-bottom: 10px;"></i>
+            <h4 style="margin-bottom: 5px;">Sistem DUPAT</h4>
+            <p style="font-size: 11px; color: var(--text-secondary);">Dokumentasi digital usulan penghapusan aset.</p>
+          </div>
+          <div class="glass-card">
+            <i class="fa-solid fa-clock-rotate-left" style="font-size: 24px; color: var(--astra-blue); margin-bottom: 10px;"></i>
+            <h4 style="margin-bottom: 5px;">Audit Trail History</h4>
+            <p style="font-size: 11px; color: var(--text-secondary);">Log lengkap histori pemindahan &amp; servis barang.</p>
+          </div>
+          <div class="glass-card">
+            <i class="fa-solid fa-chart-column" style="font-size: 24px; color: var(--astra-blue); margin-bottom: 10px;"></i>
+            <h4 style="margin-bottom: 5px;">Dashboard Monitor</h4>
+            <p style="font-size: 11px; color: var(--text-secondary);">Statistik aset, status stok bahan, dan visualisasi interaktif.</p>
+          </div>
+          <div class="glass-card">
+            <i class="fa-solid fa-bell" style="font-size: 24px; color: var(--astra-blue); margin-bottom: 10px;"></i>
+            <h4 style="margin-bottom: 5px;">SLA Alerts</h4>
+            <p style="font-size: 11px; color: var(--text-secondary);">Notifikasi otomatis ketika jadwal audit opname jatuh tempo.</p>
+          </div>
+          <div class="glass-card">
+            <i class="fa-solid fa-bug-slash" style="font-size: 24px; color: var(--astra-blue); margin-bottom: 10px;"></i>
+            <h4 style="margin-bottom: 5px;">Bug Fixes</h4>
+            <p style="font-size: 11px; color: var(--text-secondary);">Perbaikan error export data dan optimalisasi database query.</p>
+          </div>
+          <div class="glass-card">
+            <i class="fa-solid fa-users-gear" style="font-size: 24px; color: var(--astra-blue); margin-bottom: 10px;"></i>
+            <h4 style="margin-bottom: 5px;">Role Management</h4>
+            <p style="font-size: 11px; color: var(--text-secondary);">Akses berjenjang Koordinator UPT, PIC Lab, &amp; Laboran.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 29 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 30: WORKFLOW STOCK OPNAME -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Workflow Stock Opname" data-phase="improve">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Workflow Stock Opname</h2>
+          <div class="slide-subtitle-wrapper">Mekanisme Audit Fisik Digital</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="flowchart-container animate-fade-in-up">
+          <div class="flow-node">
+            <i class="fa-solid fa-calendar-plus" style="margin-bottom: 5px;"></i>
+            <div>1. Generate Jadwal</div>
+          </div>
+          <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="flow-node">
+            <i class="fa-solid fa-camera" style="margin-bottom: 5px;"></i>
+            <div>2. Scan QR Code</div>
+          </div>
+          <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="flow-node">
+            <i class="fa-solid fa-circle-nodes" style="margin-bottom: 5px;"></i>
+            <div>3. Verifikasi Database</div>
+          </div>
+          <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="flow-node">
+            <i class="fa-solid fa-signature" style="margin-bottom: 5px;"></i>
+            <div>4. Approval Online</div>
+          </div>
+          <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="flow-node">
+            <i class="fa-solid fa-circle-check" style="margin-bottom: 5px;"></i>
+            <div>5. Closing Opname</div>
+          </div>
+        </div>
+        <p class="section-paragraph" style="margin-top: 25px; font-size: 13px;">
+          Setiap scan akan otomatis membandingkan database lokasinya. Jika ada kecocokan, status berubah menjadi "Terverifikasi". Jika tidak cocok, status akan memicu peringatan "Mismatch Lokasi".
+        </p>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 30 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 31: WORKFLOW MUTASI -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Workflow Mutasi" data-phase="improve">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Workflow Mutasi</h2>
+          <div class="slide-subtitle-wrapper">Prosedur Perpindahan Aset Elektronik</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="flowchart-container animate-fade-in-up">
+          <div class="flow-node">
+            <i class="fa-solid fa-file-import" style="margin-bottom: 5px;"></i>
+            <div>1. Pengajuan Mutasi</div>
+          </div>
+          <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="flow-node">
+            <i class="fa-solid fa-clipboard-check" style="margin-bottom: 5px;"></i>
+            <div>2. Approval PIC Lab</div>
+          </div>
+          <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="flow-node">
+            <i class="fa-solid fa-truck-ramp-box" style="margin-bottom: 5px;"></i>
+            <div>3. Perpindahan Fisik</div>
+          </div>
+          <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="flow-node">
+            <i class="fa-solid fa-database" style="margin-bottom: 5px;"></i>
+            <div>4. Update Lokasi DB</div>
+          </div>
+          <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="flow-node">
+            <i class="fa-solid fa-history" style="margin-bottom: 5px;"></i>
+            <div>5. Log Histori</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 31 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 32: WORKFLOW DUPAT -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Workflow DUPAT" data-phase="improve">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Workflow DUPAT</h2>
+          <div class="slide-subtitle-wrapper">Mekanisme Usulan Penghapusan Aset</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="flowchart-container animate-fade-in-up">
+          <div class="flow-node">
+            <i class="fa-solid fa-trash-can-arrow-up" style="margin-bottom: 5px;"></i>
+            <div>1. Pengajuan DUPAT</div>
+          </div>
+          <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="flow-node">
+            <i class="fa-solid fa-user-shield" style="margin-bottom: 5px;"></i>
+            <div>2. Approval Pimpinan</div>
+          </div>
+          <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="flow-node">
+            <i class="fa-solid fa-file-pdf" style="margin-bottom: 5px;"></i>
+            <div>3. Penerbitan BAST</div>
+          </div>
+          <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="flow-node">
+            <i class="fa-solid fa-box-tissue" style="margin-bottom: 5px;"></i>
+            <div>4. Karantina Fisik</div>
+          </div>
+          <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="flow-node">
+            <i class="fa-solid fa-circle-minus" style="margin-bottom: 5px;"></i>
+            <div>5. Penghapusan DB</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 32 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 33: MOCKUP DASHBOARD MONITORING -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Mockup Dashboard" data-phase="improve">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Dashboard System Mockup</h2>
+          <div class="slide-subtitle-wrapper">Interface Web Control Center V2</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <!-- Dashboard Mockup Frame -->
+        <div class="mockup-window animate-fade-in-up" style="width: 100%; height: 350px;">
+          <div class="mockup-header">
+            <div class="mockup-dot red"></div>
+            <div class="mockup-dot yellow"></div>
+            <div class="mockup-dot green"></div>
+            <div class="mockup-address">https://asset.upt-informatika.astra.co.id/dashboard</div>
+          </div>
+          <div class="mockup-body">
+            <!-- Mockup Sidebar -->
+            <div class="mockup-sidebar">
+              <div class="mockup-sidebar-item active"><i class="fa-solid fa-house"></i> Dashboard</div>
+              <div class="mockup-sidebar-item"><i class="fa-solid fa-qrcode"></i> Stock Opname</div>
+              <div class="mockup-sidebar-item"><i class="fa-solid fa-route"></i> Mutasi Aset</div>
+              <div class="mockup-sidebar-item"><i class="fa-solid fa-trash-can"></i> DUPAT</div>
+              <div style="margin-top: auto; font-size: 9px; color: var(--text-muted);">
+                <span class="status-indicator-live"></span> Live System
+              </div>
+            </div>
+            <!-- Mockup Content Area -->
+            <div class="mockup-content">
+              <div class="mockup-navbar">
+                <span class="mockup-nav-title">Asset Monitoring &amp; Control</span>
+                <span style="font-size: 11px;"><i class="fa-solid fa-user-tie"></i> Admin UPT</span>
+              </div>
+              <!-- Stat Cards -->
+              <div class="mockup-card-grid">
+                <div class="mockup-stat-card">
+                  <div class="mockup-stat-label">Total Aset Aktif</div>
+                  <div class="mockup-stat-val">866 Item</div>
+                </div>
+                <div class="mockup-stat-card">
+                  <div class="mockup-stat-label">Sedang Dipinjam</div>
+                  <div class="mockup-stat-val" id="mockActiveLoans">169 Item</div>
+                </div>
+                <div class="mockup-stat-card">
+                  <div class="mockup-stat-label">Live User Aktif</div>
+                  <div class="mockup-stat-val" id="mockLiveUsers">12</div>
+                </div>
+              </div>
+              <!-- List Alert -->
+              <div class="alert-list-mock" style="font-size: 11px; background: #FFF; padding: 12px; border-radius: 6px; border: 1px solid var(--astra-border);">
+                <strong style="color: var(--accent-orange);"><i class="fa-solid fa-bell"></i> Peringatan Operasional:</strong>
+                <ul style="list-style: none; margin-top: 5px; color: var(--text-secondary); display: flex; flex-direction: column; gap: 4px;">
+                  <li>- Jadwal Stock Opname Lab Rekayasa Perangkat Lunak mendekati SLA (H-2)</li>
+                  <li>- Usulan DUPAT Aset #AST-4929 menunggu persetujuan Koordinator</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 33 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 34: MOCKUP MOBILE SCANNER -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Mockup Scanner" data-phase="improve">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Stock Opname Scan Simulator</h2>
+          <div class="slide-subtitle-wrapper">Interface QR Code Mobile Web App</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="slide-grid-2">
+          <!-- Mobile simulator -->
+          <div class="mobile-mockup animate-zoom-in" style="margin: 0 auto;">
+            <div class="mobile-inner">
+              <div class="mobile-notch"></div>
+              <div class="mobile-header">SO QR SCANNER</div>
+              <div class="mobile-body">
+                <div class="scanner-box" id="scannerMock">
+                  <div class="scanner-line"></div>
+                  <div class="scanner-icon"><i class="fa-solid fa-qrcode"></i></div>
+                  <span id="mockStatusText" style="font-size: 10px; font-weight: 700; color: var(--text-secondary);">Kamera Siap</span>
+                </div>
+                <button id="btnStartScanMock" style="background-color: var(--astra-blue); color: #FFF; border: none; padding: 10px; border-radius: 8px; font-weight: 700; cursor: pointer; transition: 0.2s;">
+                  Mulai Pindai QR
+                </button>
+                <!-- Decoded Mockup Result Card -->
+                <div id="mockResultCard" style="display: none; background: #FFF; padding: 10px; border-radius: 8px; border: 1px solid var(--accent-teal);">
+                  <div style="font-weight: 700; color: var(--accent-teal); font-size: 11px;">Aset Terdeteksi</div>
+                  <table style="width: 100%; font-size: 10px; margin-top: 5px;">
+                    <tr><td>Kode:</td><td><strong>AST-2026-092</strong></td></tr>
+                    <tr><td>Barang:</td><td><strong>PC Desktop Dell Optiplex</strong></td></tr>
+                    <tr><td>Lokasi DB:</td><td><strong>Lab Jaringan</strong></td></tr>
+                    <tr><td>Status SO:</td><td><strong style="color: var(--accent-teal);">Verified</strong></td></tr>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="glass-card animate-fade-in-up delay-2" style="display: flex; flex-direction: column; justify-content: center;">
+            <h3 style="color: var(--astra-blue); margin-bottom: 15px;"><i class="fa-solid fa-bolt"></i> Mekanisme Scanning Instan</h3>
+            <p class="section-paragraph" style="text-align: left; font-size: 14px; line-height: 1.6;">
+              Laboran cukup membuka browser di smartphone masing-masing, login, dan mengarahkan kamera ke QR Code yang tertempel di barang.
+            </p>
+            <p class="section-paragraph" style="text-align: left; font-size: 14px; line-height: 1.6; margin-top: 10px;">
+              Dengan integrasi QR Code, waktu verifikasi fisik satu barang dapat diselesaikan dalam <strong>kurang dari 3 detik</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 34 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 35: DEVELOPMENT ROADMAP -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Development Roadmap" data-phase="improve">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Project Roadmap</h2>
+          <div class="slide-subtitle-wrapper">Peta Jalan Pengembangan Sistem</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="why-timeline animate-fade-in-up" style="flex-direction: row; justify-content: space-between; padding-left: 0; gap: 20px;">
+          <!-- Custom Timeline Node 1 -->
+          <div style="flex: 1; text-align: center; position: relative;">
+            <div style="width: 40px; height: 40px; border-radius: 50%; background-color: var(--astra-blue); color: #FFF; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px auto; font-weight: 700;">2025</div>
+            <div class="glass-card">
+              <h4 style="font-size: 14px; color: var(--astra-blue); margin-bottom: 5px;">Versi 1.0 (Luncur)</h4>
+              <p style="font-size: 11px; color: var(--text-secondary);">Migrasi basis data awal dari spreadsheet ke sistem web terpusat.</p>
+            </div>
+          </div>
+          <!-- Custom Timeline Node 2 -->
+          <div style="flex: 1; text-align: center; position: relative;">
+            <div style="width: 40px; height: 40px; border-radius: 50%; background-color: var(--accent-teal); color: #FFF; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px auto; font-weight: 700;">2026</div>
+            <div class="glass-card" style="border-color: var(--accent-teal);">
+              <h4 style="font-size: 14px; color: var(--accent-teal); margin-bottom: 5px;">Versi 2.0 (Sekarang)</h4>
+              <p style="font-size: 11px; color: var(--text-secondary);">Implementasi QR Code, modul mutasi, DUPAT, dan Dashboard monitoring.</p>
+            </div>
+          </div>
+          <!-- Custom Timeline Node 3 -->
+          <div style="flex: 1; text-align: center; position: relative;">
+            <div style="width: 40px; height: 40px; border-radius: 50%; background-color: var(--accent-orange); color: #FFF; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px auto; font-weight: 700;">2027</div>
+            <div class="glass-card">
+              <h4 style="font-size: 14px; color: var(--accent-orange); margin-bottom: 5px;">Versi 3.0 (Target)</h4>
+              <p style="font-size: 11px; color: var(--text-secondary);">Integrasi tag RFID aktif untuk pelacakan koordinat real-time di gedung.</p>
+            </div>
+          </div>
+          <!-- Custom Timeline Node 4 -->
+          <div style="flex: 1; text-align: center; position: relative;">
+            <div style="width: 40px; height: 40px; border-radius: 50%; background-color: var(--astra-grey); color: #FFF; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px auto; font-weight: 700;">2028</div>
+            <div class="glass-card">
+              <h4 style="font-size: 14px; color: var(--text-primary); margin-bottom: 5px;">Versi 4.0 (Visi)</h4>
+              <p style="font-size: 11px; color: var(--text-secondary);">AI-based maintenance prediction &amp; automasi pengadaan barang habis pakai.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 35 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 36: CONTROL COVER -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Control Phase Divider" data-phase="control">
+      <div class="cover-background" style="background: radial-gradient(circle at 30% 70%, #FFEBEE 0%, #FFFFFF 100%);"></div>
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Fase 05</h2>
+          <div class="slide-subtitle-wrapper">Fase Pengendalian Performa</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content text-center">
+        <h1 class="animate-zoom-in" style="font-size: 80px; font-weight: 900; color: var(--accent-red); letter-spacing: -2px;">CONTROL</h1>
+        <p class="animate-fade-in-up delay-2 section-paragraph" style="margin-top: 20px;">
+          "Menetapkan Rencana Kontrol, Mengaktifkan Alarm Reminder, Memonitor KPI Stabilitas, dan Membandingkan Kinerja Sebelum-Sesudah."
+        </p>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 36 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 37: CONTROL PLAN -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Control Plan" data-phase="control">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Control Plan</h2>
+          <div class="slide-subtitle-wrapper">Menjaga Stabilitas Hasil Perbaikan</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="flowchart-container animate-fade-in-up">
+          <div class="flow-node">
+            <i class="fa-solid fa-eye" style="margin-bottom: 5px; color: var(--astra-blue);"></i>
+            <div>1. Monitoring Harian</div>
+          </div>
+          <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="flow-node">
+            <i class="fa-solid fa-clock" style="margin-bottom: 5px; color: var(--astra-blue);"></i>
+            <div>2. Auto-Reminder</div>
+          </div>
+          <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="flow-node">
+            <i class="fa-solid fa-desktop" style="margin-bottom: 5px; color: var(--astra-blue);"></i>
+            <div>3. Dashboard Review</div>
+          </div>
+          <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="flow-node">
+            <i class="fa-solid fa-clipboard-check" style="margin-bottom: 5px; color: var(--astra-blue);"></i>
+            <div>4. Audit Bulanan</div>
+          </div>
+          <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="flow-node">
+            <i class="fa-solid fa-ranking-stars" style="margin-bottom: 5px; color: var(--astra-blue);"></i>
+            <div>5. Evaluasi Manajemen</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 37 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 38: REMINDER SYSTEM -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Reminder System" data-phase="control">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Sistem Peringatan Otomatis (Alerts)</h2>
+          <div class="slide-subtitle-wrapper">Pencegahan Keterlambatan Opname &amp; Transaksi</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="reminder-container animate-fade-in-up">
+          <!-- Notification 1 -->
+          <div class="reminder-notification high">
+            <div class="reminder-icon-box"><i class="fa-solid fa-circle-exclamation"></i></div>
+            <div class="reminder-content">
+              <div class="reminder-title">JADWAL OPNAME JATUH TEMPO (SLA LIMIT)</div>
+              <div class="reminder-desc">Audit Fisik Lab Rekayasa Perangkat Lunak (RPL) belum ditutup. Tersisa 24 jam sebelum status terlambat.</div>
+            </div>
+            <span class="reminder-badge">High Priority</span>
+          </div>
+          <!-- Notification 2 -->
+          <div class="reminder-notification warning">
+            <div class="reminder-icon-box"><i class="fa-solid fa-triangle-exclamation"></i></div>
+            <div class="reminder-content">
+              <div class="reminder-title">PENGAJUAN DUPAT MENUNGGU VERIFIKASI</div>
+              <div class="reminder-desc">Usulan berkas DUPAT #AST-4929 oleh Laboran Budi telah diajukan 3 hari yang lalu. Butuh review Koordinator.</div>
+            </div>
+            <span class="reminder-badge">Pending</span>
+          </div>
+          <!-- Notification 3 -->
+          <div class="reminder-notification normal">
+            <div class="reminder-icon-box"><i class="fa-solid fa-bell"></i></div>
+            <div class="reminder-content">
+              <div class="reminder-title">PINJAMAN MELEBIHI BATAS WAKTU (OVERDUE)</div>
+              <div class="reminder-desc">Mahasiswa Andi belum mengembalikan 2 unit kabel LAN Tester di Lab Jaringan (Jatuh tempo: 3 hari yang lalu).</div>
+            </div>
+            <span class="reminder-badge">Normal</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 38 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 39: DASHBOARD KPI CONTROL -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Dashboard KPI" data-phase="control">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Dashboard KPI Control</h2>
+          <div class="slide-subtitle-wrapper">Analisis Data Stabilitas Pasca Implementasi</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="slide-grid-2">
+          <div class="glass-card animate-fade-in-up">
+            <h3 class="chart-title">Proporsi Sebaran Aset Saat Ini</h3>
+            <div class="chart-area">
+              <canvas id="controlPieChart"></canvas>
+            </div>
+          </div>
+          <div class="glass-card animate-fade-in-up delay-2">
+            <h3 class="chart-title">Analisis Perbandingan Kualitas Sistem (V1 vs V2)</h3>
+            <div class="chart-area">
+              <canvas id="controlRadarChart"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 39 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 40: BEFORE VS AFTER -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Before vs After" data-phase="control">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Before vs After</h2>
+          <div class="slide-subtitle-wrapper">Pencapaian Mutu Continuous Improvement</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="chart-container-wrapper animate-fade-in-up">
+          <div class="chart-card-full">
+            <h3 class="chart-title">Grafik Perbandingan Durasi Proses (Dalam Hari Kerja)</h3>
+            <div class="chart-area">
+              <canvas id="beforeAfterBarChart"></canvas>
+            </div>
+          </div>
+          <div class="compare-container" style="grid-template-columns: 1fr; gap: 15px;">
+            <div class="compare-card before" style="padding: 12px;">
+              <h4 class="compare-card-title" style="margin-bottom: 5px;">Sebelum Perbaikan (V1)</h4>
+              <ul class="compare-list" style="font-size: 11px; gap: 5px;">
+                <li><i class="fa-solid fa-triangle-exclamation" style="color: var(--accent-red);"></i> Stock Opname memakan waktu 15 hari.</li>
+                <li><i class="fa-solid fa-triangle-exclamation" style="color: var(--accent-red);"></i> Banyak mutasi barang tidak terdata.</li>
+                <li><i class="fa-solid fa-triangle-exclamation" style="color: var(--accent-red);"></i> Penanganan admin manual memakan biaya lembur.</li>
+              </ul>
+            </div>
+            <div class="compare-card after" style="padding: 12px;">
+              <h4 class="compare-card-title" style="margin-bottom: 5px;">Sesudah Perbaikan (V2)</h4>
+              <ul class="compare-list" style="font-size: 11px; gap: 5px;">
+                <li><i class="fa-solid fa-circle-check" style="color: var(--accent-teal);"></i> Stock Opname selesai dalam 2 hari saja.</li>
+                <li><i class="fa-solid fa-circle-check" style="color: var(--accent-teal);"></i> 100% mutasi terekam dengan log terverifikasi.</li>
+                <li><i class="fa-solid fa-circle-check" style="color: var(--accent-teal);"></i> Efisiensi biaya operasional cetak kertas berkurang.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 40 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 41: BENEFIT REALIZATION -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Benefit Realisasi" data-phase="control">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Benefit Realization</h2>
+          <div class="slide-subtitle-wrapper">Dampak Positif Bagi Organisasi</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="slide-grid-2">
+          <div class="glass-card animate-fade-in-up">
+            <h3 style="color: var(--astra-blue); margin-bottom: 15px;"><i class="fa-solid fa-money-bill-trend-up"></i> Benefit Nyata (Tangible)</h3>
+            <ul style="list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 13px; color: var(--text-secondary);">
+              <li><i class="fa-solid fa-square-check" style="color: var(--accent-teal);"></i> <strong>Menurunkan Biaya Operasional:</strong> Penghematan cetak kertas checklist hingga <span class="count-up-number" data-target="18990000" data-suffix="">Rp0</span> per tahun anggaran.</li>
+              <li><i class="fa-solid fa-square-check" style="color: var(--accent-teal);"></i> <strong>Penyelamatan Aset:</strong> Mengurangi risiko kehilangan aset fisik akibat mutasi ilegal.</li>
+              <li><i class="fa-solid fa-square-check" style="color: var(--accent-teal);"></i> <strong>Efisiensi Jam Kerja:</strong> Mengurangi 12 hari lembur laboran per siklus audit.</li>
+            </ul>
+          </div>
+          <div class="glass-card accent-teal animate-fade-in-up delay-2">
+            <h3 style="color: var(--accent-teal); margin-bottom: 15px;"><i class="fa-solid fa-heart-pulse"></i> Benefit Tak Nyata (Intangible)</h3>
+            <ul style="list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 13px; color: var(--text-secondary);">
+              <li><i class="fa-solid fa-square-check" style="color: var(--accent-teal);"></i> <strong>Peningkatan Transparansi:</strong> Seluruh riwayat mutasi &amp; DUPAT terpantau terbuka oleh pimpinan.</li>
+              <li><i class="fa-solid fa-square-check" style="color: var(--accent-teal);"></i> <strong>Kepatuhan Regulasi SOP:</strong> Mendorong budaya disiplin pencatatan aset di UPT Informatika.</li>
+              <li><i class="fa-solid fa-square-check" style="color: var(--accent-teal);"></i> <strong>Kemudahan Audit Akreditasi:</strong> Data aset selalu siap sedia secara real-time kapan pun dibutuhkan.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 41 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 42: FUTURE DEVELOPMENT -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Pengembangan Masa Depan" data-phase="control">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Future Development</h2>
+          <div class="slide-subtitle-wrapper">Rencana Pengembangan Tahap Selanjutnya</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="slide-grid-4 animate-fade-in-up">
+          <div class="glass-card">
+            <i class="fa-solid fa-mobile-screen-button" style="font-size: 24px; color: var(--astra-blue); margin-bottom: 10px;"></i>
+            <h4 style="margin-bottom: 5px;">Native Mobile App</h4>
+            <p style="font-size: 11px; color: var(--text-secondary);">Mengembangkan aplikasi Android/iOS native untuk performa scan lebih stabil.</p>
+          </div>
+          <div class="glass-card">
+            <i class="fa-solid fa-tower-broadcast" style="font-size: 24px; color: var(--astra-blue); margin-bottom: 10px;"></i>
+            <h4 style="margin-bottom: 5px;">RFID Tracking</h4>
+            <p style="font-size: 11px; color: var(--text-secondary);">Integrasi sensor gerbang RFID di lab untuk pelacakan mutasi otomatis tanpa scan manual.</p>
+          </div>
+          <div class="glass-card">
+            <i class="fa-solid fa-robot" style="font-size: 24px; color: var(--astra-blue); margin-bottom: 10px;"></i>
+            <h4 style="margin-bottom: 5px;">Predictive Maintenance</h4>
+            <p style="font-size: 11px; color: var(--text-secondary);">Menggunakan machine learning untuk memprediksi kapan PC / AC lab membutuhkan perawatan.</p>
+          </div>
+          <div class="glass-card">
+            <i class="fa-solid fa-network-wired" style="font-size: 24px; color: var(--astra-blue); margin-bottom: 10px;"></i>
+            <h4 style="margin-bottom: 5px;">Integrasi Pusat</h4>
+            <p style="font-size: 11px; color: var(--text-secondary);">Sinkronisasi data aset UPT dengan database sarana prasarana pusat secara realtime.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 42 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 43: KESIMPULAN & SARAN -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section" data-title="Kesimpulan &amp; Saran" data-phase="control">
+      <div class="slide-header">
+        <div class="slide-title-wrapper">
+          <h2>Kesimpulan &amp; Saran</h2>
+          <div class="slide-subtitle-wrapper">Penutup Kajian QCC</div>
+        </div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content">
+        <div class="slide-grid-2">
+          <div class="glass-card animate-fade-in-up">
+            <h3 style="color: var(--astra-blue); margin-bottom: 15px;"><i class="fa-solid fa-lightbulb"></i> Kesimpulan Proyek</h3>
+            <p class="section-paragraph" style="text-align: left; font-size: 13px; line-height: 1.6; margin-bottom: 10px;">
+              Penerapan metodologi <strong>DMAIC</strong> pada pengembangan Sistem Asset V2 sukses menghilangkan kendala utama berupa proses stock opname manual yang lambat (dari 15 hari memotong ke &le; 3 hari).
+            </p>
+            <p class="section-paragraph" style="text-align: left; font-size: 13px; line-height: 1.6;">
+              Pilar fungsional baru seperti log mutasi ter-approve dan modul DUPAT memberikan kendali pengawasan penuh kepada pimpinan UPT Informatika demi akurasi data 100%.
+            </p>
+          </div>
+          <div class="glass-card accent-orange animate-fade-in-up delay-2">
+            <h3 style="color: var(--accent-orange); margin-bottom: 15px;"><i class="fa-solid fa-comments"></i> Rekomendasi / Saran</h3>
+            <p class="section-paragraph" style="text-align: left; font-size: 13px; line-height: 1.6; margin-bottom: 10px;">
+              1. <strong>Sosialisasi SOP Mutasi Baru:</strong> Perlu diadakan briefing khusus bagi seluruh laboran agar setiap pergeseran sekecil apa pun selalu diajukan via sistem.
+            </p>
+            <p class="section-paragraph" style="text-align: left; font-size: 13px; line-height: 1.6;">
+              2. <strong>Perawatan Label QR:</strong> Direkomendasikan mencetak label QR menggunakan bahan stiker sintesis/plastik laminasi tahan air agar tidak mudah sobek.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-footer">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 43 dari 44</span>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- SLIDE 44: THANK YOU -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="slide-section text-center" data-title="Penutup" data-phase="info" style="justify-content: center; background: radial-gradient(circle at 50% 50%, var(--astra-blue-dark) 0%, #00132E 100%); color: #FFFFFF;">
+      <div class="slide-header" style="border: none; position: absolute; top: 40px; left: 60px; right: 60px;">
+        <div></div>
+        <div class="slide-logo-wrapper">
+          <span class="astra-logo-text" style="color: #FFFFFF;">ASTRA</span>
+          <div class="astra-logo-red-bar"></div>
+        </div>
+      </div>
+
+      <div class="slide-content text-center" style="color: #FFFFFF;">
+        <h1 class="animate-zoom-in" style="font-size: 64px; font-weight: 800; letter-spacing: -1.5px; margin-bottom: 15px;">TERIMA KASIH</h1>
+        <p class="animate-fade-in-up delay-2" style="font-size: 20px; color: rgba(255, 255, 255, 0.7); max-width: 600px; margin: 0 auto 30px auto; font-weight: 300;">
+          Membangun Budaya Mutu Bersama Continuous Improvement UPT Informatika.
+        </p>
+        <div class="animate-fade-in-up delay-3" style="font-size: 14px; text-transform: uppercase; letter-spacing: 2px; font-weight: 700; color: var(--accent-teal);">
+          Quality Control Circle • Astra Corporate Style
+        </div>
+      </div>
+
+      <div class="slide-footer" style="border-color: rgba(255,255,255,0.1); position: absolute; bottom: 30px; left: 60px; right: 60px; color: rgba(255, 255, 255, 0.5);">
+        <span>QCC DMAIC Presentation • UPT Informatika</span>
+        <span>Slide 44 dari 44</span>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- External Library JS (Chart.js CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- Presentation Logic JS -->
+  <script src="js/main.js"></script>
+  <script src="js/chart.js"></script>
+  <script src="js/animation.js"></script>
+</body>
+</html>

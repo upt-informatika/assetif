@@ -1,0 +1,181 @@
+/* -------------------------------------------------------------
+ * RESPONSIVE CSS - ASTRA CORPORATE DMAIC PRESENTATION (VERSI 2)
+ * ------------------------------------------------------------- */
+
+@media (max-width: 1440px) {
+  .slide-section {
+    padding: 30px 45px 20px 45px;
+  }
+  .cover-title {
+    font-size: 32px;
+  }
+  .cover-subtitle {
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+  .slide-title-wrapper h2 {
+    font-size: 24px;
+  }
+  .kpi-number {
+    font-size: 30px;
+  }
+  .fishbone-wrapper {
+    height: 320px;
+  }
+  .fishbone-head {
+    height: 70px;
+    font-size: 11px;
+  }
+  .fishbone-bone {
+    width: 130px;
+    height: 100px;
+  }
+  .why-timeline {
+    gap: 10px;
+  }
+  .why-number {
+    width: 32px;
+    height: 32px;
+    font-size: 14px;
+    left: -32px;
+  }
+  .why-card {
+    padding: 10px;
+  }
+  .charter-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 1024px) {
+  .slide-section {
+    padding: 25px 30px 15px 30px;
+    scroll-snap-align: none;
+    scroll-snap-stop: normal;
+    height: auto;
+    min-height: 100vh;
+  }
+  
+  .presentation-container {
+    scroll-snap-type: none;
+    overflow-y: auto;
+  }
+  
+  .cover-wrapper {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    text-align: center;
+  }
+  
+  .cover-illustration {
+    order: -1;
+  }
+  
+  .cover-meta {
+    justify-content: center;
+  }
+  
+  .slide-grid-2 {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .slide-grid-3 {
+    grid-template-columns: 1fr;
+  }
+  
+  .slide-grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .kpi-counter-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .chart-container-wrapper {
+    grid-template-columns: 1fr;
+  }
+  
+  .sipoc-wrapper {
+    grid-template-columns: 1fr;
+  }
+  
+  .chevron-timeline-wrapper {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .chevron-step {
+    width: 100%;
+    margin: 0;
+  }
+  
+  .compare-container {
+    grid-template-columns: 1fr;
+  }
+  
+  .lifecycle-grid {
+    justify-content: center;
+  }
+  
+  .dots-nav {
+    display: none; /* Hide dots navigation on tablet/mobile */
+  }
+  
+  .fishbone-wrapper {
+    height: auto;
+    min-height: 400px;
+    padding: 20px;
+  }
+  
+  .fishbone-spine, .fishbone-bone {
+    display: none; /* Hide styled fishbone skeleton, show list view on small screens */
+  }
+  
+  .fishbone-head {
+    position: relative;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  
+  .fishbone-head::before {
+    display: none;
+  }
+  
+  .bone-cause-list-mobile {
+    display: block !important;
+    width: 100%;
+  }
+  
+  .bone-mobile-category {
+    margin-bottom: 15px;
+    background-color: var(--bg-main);
+    border-radius: 8px;
+    padding: 12px;
+    border-left: 4px solid var(--astra-blue);
+  }
+}
+
+@media (max-width: 768px) {
+  .slide-header {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+  
+  .slide-logo-wrapper {
+    align-self: flex-end;
+  }
+  
+  .slide-footer {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+  
+  .charter-grid {
+    grid-template-columns: 1fr;
+  }
+}
